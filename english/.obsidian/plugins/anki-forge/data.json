@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "endpoint": "http://127.0.0.1:8765",
+    "deck": "Default",
+    "folderDecks": true,
+    "cardTag": "card",
+    "context": true,
+    "defaultTag": "obsidian",
+    "inlineSeparator": "::",
+    "reverseSeparator": ":::",
+    "syncOnClose": true,
+    "pullOnOpen": true
+  },
+  "state": {
+    "version": 1,
+    "cards": {
+      "1dop3jk2by": {
+        "noteId": 1787193154480,
+        "fingerprint": "64a31e9f",
+        "deck": "English::Pronouns::I",
+        "source": {
+          "kind": "basic",
+          "front": "anki-deck: English",
+          "back": "Pronouns",
+          "tags": []
+        },
+        "remote": {
+          "kind": "basic",
+          "front": "anki-deck: English",
+          "back": "Pronouns",
+          "tags": []
+        },
+        "filePath": "English/Pronouns/I/I.md"
+      },
+      "1mskmh8dsq": {
+        "noteId": 1787193154520,
+        "fingerprint": "00f7687a",
+        "deck": "English::Pronouns::I",
+        "source": {
+          "kind": "basic",
+          "front": "Translate the word -> I",
+          "back": "Forms\nSubject: I\nObject: me\nPossessive determiner: my\nPossessive pronoun: mine\nReflexive: myself\nExplanation\nI is the first-person singular subject pronoun. It is used when the speaker is the one performing the action of the verb.",
+          "tags": []
+        },
+        "remote": {
+          "kind": "basic",
+          "front": "Translate the word -> I",
+          "back": "Forms\nSubject: I\nObject: me\nPossessive determiner: my\nPossessive pronoun: mine\nReflexive: myself\nExplanation\nI is the first-person singular subject pronoun. It is used when the speaker is the one performing the action of the verb.",
+          "tags": []
+        },
+        "filePath": "English/Pronouns/I/I.md"
+      }
+    }
+  }
+}

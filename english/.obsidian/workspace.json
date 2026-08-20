@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5f4117627b5e740d",
+        "id": "7fc7a305f0d145d4",
         "type": "tabs",
         "children": [
           {
-            "id": "2c5d2f9484f5b01d",
+            "id": "0daa555378136bcf",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "English/Pronouns/I/I.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "I"
+              "title": "New tab"
             }
           }
         ]
@@ -55,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:/English",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -185,23 +181,40 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "anki-forge:Sync flashcards to Anki": false
     }
   },
-  "active": "2c5d2f9484f5b01d",
+  "active": "0daa555378136bcf",
   "lastOpenFiles": [
-    "English/Pronouns/I/I.md",
-    "English/Pronouns/I/me.md",
-    "English/Pronouns/I/Sentences/You're one of mine.md",
-    "English/Pronouns/I/Sentences/So, this candy is for me.md",
-    "English/Pronouns/I/Sentences/My mind is going crazy right now.md",
-    "English/Pronouns/I/Sentences/I dont like to be alone with myself.md",
-    "English/Pronouns/I/Sentences/I have a dream.md",
+    "English/Pronouns/We/We.md",
+    "English/Pronouns/We/us.md",
+    "Sentences/Looking for ourselves i felt so much pride.md",
+    "English/Pronouns/We/ours.md",
+    "English/Pronouns/They/They.md",
+    "Sentences/They are talking about us i think.md",
+    "Sentences/This house is ours.md",
+    "Sentences/We will have our proper house.md",
+    "Sentences/We are together right now and forever, i promise.md",
+    "English/Pronouns/We/our.md",
+    "English/Pronouns/We/ourselves.md",
+    "English/Pronouns/They/themselves.md",
+    "English/Pronouns/They/them.md",
+    "English/Pronouns/They/their.md",
+    "Sentences/We discovered the problems but these problems are theirs.md",
+    "Sentences/The collectors only think about themselves.md",
+    "Sentences/I'm listening to their songs.md",
+    "Sentences/I'm afraid of them sometimes.md",
+    "Sentences/They are a beautiful couple.md",
+    "English/Pronouns/They/theirs.md",
+    "English/Pronouns/You/you.md",
+    "English/Pronouns/You/your.md",
+    "Sentences/These friends are yours -  I have something of yours.md",
+    "Sentences/Look at yourself in the mirror. - You all need to push yourselves harder if you want to win..md",
+    "Sentences/I like your smile.md",
+    "Sentences/Hey, we are talking about you.md",
+    "Untitled.canvas",
     "English/Pronouns/I/Sentences",
-    "English/Pronouns/I/myself.md",
-    "English/Pronouns/I/mine.md",
-    "English/Pronouns/I/my.md",
-    "English/Verbs/go/go.md",
     "English/Pronouns/We",
     "English/Pronouns/It",
     "English/Pronouns/She",
@@ -209,23 +222,8 @@
     "English/Pronouns/You",
     "English/Pronouns/I",
     "English/Pronouns/He",
-    "English/Verbs/go/Sentences/Wait for me! I'm going.md",
-    "English/Verbs/go/Sentences/He goes to home.md",
-    "English/Verbs/go/Sentences/She goes to school.md",
-    "English/Verbs/go/goes.md",
-    "English/Verbs/go/Sentences/It makes me go to school again.md",
-    "English/Verbs/go/Sentences/They had never gone to work.md",
-    "English/Verbs/go/Sentences/They never go to work.md",
-    "English/Verbs/go/Sentences/He went home.md",
-    "English/Verbs/go/Sentences/She went home because she had an appointment.md",
-    "English/Verbs/go/Sentences/They have to go.md",
-    "English/Verbs/go/Sentences/Having gone to his country.md",
-    "English/Verbs/go/going.md",
-    "English/Verbs/have/have.md",
-    "English/Verbs/have/Sentences/The problem I'm having is about computer and coding.md",
-    "English/Verbs/have/Sentences",
+    "Sentences",
     "English/Verbs/have",
-    "Untitled.canvas",
     "Untitled 1.canvas"
   ]
 }
